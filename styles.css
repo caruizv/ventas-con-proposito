@@ -440,3 +440,19 @@ a { color: inherit; }
   .theme-index { --max: 64rem; }
   .cards { grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr)); }
 }
+
+.price {
+  font-family: Poppins, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 0.85rem;
+  color: #2a2420;
+}
+body.theme-men, body.theme-gifts { --badge: #5a3a30; }
+body.theme-toddler { --badge: #3F6B4A; }
+body.theme-baby { --badge: #5c4a6b; }
+body.theme-cleaning { --badge: #2b4c6f; }
+.card-men { --card-accent: #5a3a30; }
+.card-toddler-guide { --card-accent: #3F6B4A; }
+.card-baby-guide { --card-accent: #5c4a6b; }
+.card-cleaning { --card-accent: #2b4c6f; }
