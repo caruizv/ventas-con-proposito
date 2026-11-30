@@ -456,3 +456,238 @@ body.theme-cleaning { --badge: #2b4c6f; }
 .card-toddler-guide { --card-accent: #3F6B4A; }
 .card-baby-guide { --card-accent: #5c4a6b; }
 .card-cleaning { --card-accent: #2b4c6f; }
+
+.theme-bedroom {
+  --bg: #F7F2EC;
+  --accent: #8C6249;
+  --accent-ink: #4A3728;
+  --rule: #8C6249;
+  --badge: #4A3728;
+  --btn: #4A3728;
+  --disclosure-bg: rgba(74, 55, 40, 0.07);
+  --tile: #F7F2EC;
+  --max: 44rem;
+}
+.theme-bedroom .visual { aspect-ratio: 1 / 1; background: #F7F2EC; }
+.theme-bedroom .visual img { aspect-ratio: 1 / 1; object-fit: contain; background: #F7F2EC; }
+.section-block { padding: 0.25rem 0 0.5rem; }
+.section-block .section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.65rem 1rem;
+  margin: 0.5rem 0 0.85rem;
+}
+.section-block .pill { margin: 0; }
+.section-block .section-tag {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  color: #5c534c;
+  font-size: 1.02rem;
+}
+.theme-bedroom .list { padding-bottom: 1.25rem; }
+@media (min-width: 640px) {
+  .theme-bedroom .item { grid-template-columns: 8.5rem 1fr; }
+}
+
+/* Christmas Kitchen & Dining Decor */
+.theme-christmas-kitchen {
+  --bg: #F7F1E8;
+  --accent: #8B2635;
+  --accent-ink: #3F5A45;
+  --rule: #8B2635;
+  --badge: #8B2635;
+  --btn: #8B2635;
+  --tile: #EFE6DA;
+  --disclosure-bg: rgba(139, 38, 53, 0.07);
+}
+.theme-christmas-kitchen .visual { aspect-ratio: 1 / 1; }
+.theme-christmas-kitchen .visual img {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #F7F1E8;
+}
+.theme-christmas-kitchen .section-block { margin: 0 0 1.75rem; }
+.theme-christmas-kitchen .section-block .sec-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 0 0.85rem;
+}
+.theme-christmas-kitchen .section-block .sec-num {
+  width: 1.7rem; height: 1.7rem;
+  border-radius: 50%;
+  background: var(--badge);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: grid; place-items: center;
+}
+.theme-christmas-kitchen .section-block h2.sec-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.theme-christmas-kitchen .section-block .sec-tag {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.theme-christmas-kitchen .section-block:nth-of-type(even) { --badge: #3F5A45; }
+.theme-christmas-kitchen .section-block:nth-of-type(even) .btn { background: #3F5A45; }
+
+/* Christmas Living Room Decor (restore if a later guide overwrote it) */
+.theme-christmas-living {
+  --bg: #F7F1E8;
+  --accent: #7A2323;
+  --accent-ink: #4A5638;
+  --rule: #7A2323;
+  --badge: #7A2323;
+  --btn: #7A2323;
+  --tile: #EFE6DA;
+  --disclosure-bg: rgba(122, 35, 35, 0.07);
+}
+.theme-christmas-living .visual { aspect-ratio: 1 / 1; }
+.theme-christmas-living .visual img {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #F7F1E8;
+}
+.theme-christmas-living .section-block { margin: 0 0 1.75rem; }
+.theme-christmas-living .section-block .sec-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 0 0.85rem;
+}
+.theme-christmas-living .section-block .sec-num {
+  width: 1.7rem; height: 1.7rem;
+  border-radius: 50%;
+  background: var(--badge);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: grid; place-items: center;
+}
+.theme-christmas-living .section-block h2.sec-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.theme-christmas-living .section-block .sec-tag {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.theme-christmas-living .section-block:nth-of-type(even) { --badge: #4A5638; }
+.theme-christmas-living .section-block:nth-of-type(even) .btn { background: #4A5638; }
+
+/* Kitchen Organization Essentials */
+.theme-kitchen-organization {
+  --bg: #F6F4EF;
+  --accent: #3D5A4C;
+  --accent-ink: #3B3A36;
+  --rule: #3D5A4C;
+  --badge: #3D5A4C;
+  --btn: #3D5A4C;
+  --tile: #EFEBE3;
+  --disclosure-bg: rgba(61, 90, 76, 0.08);
+}
+.theme-kitchen-organization .visual { aspect-ratio: 1 / 1; }
+.theme-kitchen-organization .visual img {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #F6F4EF;
+}
+.theme-kitchen-organization .section-block { margin: 0 0 1.75rem; }
+.theme-kitchen-organization .section-block .sec-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 0 0.85rem;
+}
+.theme-kitchen-organization .section-block .sec-num {
+  width: 1.7rem; height: 1.7rem;
+  border-radius: 50%;
+  background: var(--badge);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: grid; place-items: center;
+}
+.theme-kitchen-organization .section-block h2.sec-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.theme-kitchen-organization .section-block .sec-tag {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.theme-kitchen-organization .section-block:nth-of-type(even) { --badge: #3B3A36; }
+.theme-kitchen-organization .section-block:nth-of-type(even) .btn { background: #3B3A36; }
+
+
+/* Cozy Spa Bathroom Essentials */
+.theme-cozy-spa {
+  --bg: #F7F4EE;
+  --accent: #4A665A;
+  --accent-ink: #8B735B;
+  --rule: #4A665A;
+  --badge: #4A665A;
+  --btn: #4A665A;
+  --tile: #EFE8DE;
+  --disclosure-bg: rgba(74, 102, 90, 0.08);
+}
+.theme-cozy-spa .visual { aspect-ratio: 1 / 1; }
+.theme-cozy-spa .visual img {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #F7F4EE;
+}
+.theme-cozy-spa .section-block { margin: 0 0 1.75rem; }
+.theme-cozy-spa .section-block .sec-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 0 0.85rem;
+}
+.theme-cozy-spa .section-block .sec-num {
+  width: 1.7rem; height: 1.7rem;
+  border-radius: 50%;
+  background: var(--badge);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: grid; place-items: center;
+}
+.theme-cozy-spa .section-block h2.sec-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.theme-cozy-spa .section-block .sec-tag {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.theme-cozy-spa .section-block:nth-of-type(even) { --badge: #8B735B; }
+.theme-cozy-spa .section-block:nth-of-type(even) .btn { background: #8B735B; }
