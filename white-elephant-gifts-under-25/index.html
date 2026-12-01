@@ -185,8 +185,51 @@
       --btn: #2c1c18;
       --accent: #7A2323;
       --accent-ink: #7A2323;
+      --rule: #7A2323;
+      --badge: #7A2323;
+      --tile: #F3EEE8;
       --disclosure-bg: rgba(122, 35, 35, 0.06);
     }
+    /* Match live theme-* pages: square product tiles and badge-style section numbers.
+       These rules are not in the live styles.css for theme-white-elephant, so they stay inline. */
+    .theme-white-elephant .visual { aspect-ratio: 1 / 1; }
+    .theme-white-elephant .visual img {
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FAF7F3;
+    }
+    .theme-white-elephant .section-block { margin: 0 0 1.75rem; }
+    .theme-white-elephant .section-block .sec-kicker {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin: 0 0 0.85rem;
+    }
+    .theme-white-elephant .section-block .sec-num {
+      width: 1.7rem; height: 1.7rem;
+      border-radius: 50%;
+      background: var(--badge);
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: grid; place-items: center;
+    }
+    .theme-white-elephant .section-block h2.sec-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .theme-white-elephant .section-block .sec-tag {
+      margin: 0 0 0.9rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .theme-white-elephant .section-block:nth-of-type(even) { --badge: #2c1c18; }
+    .theme-white-elephant .section-block:nth-of-type(even) .btn { background: #2c1c18; }
     .price { font-family: Poppins, sans-serif; font-size: 0.95rem; font-weight: 600; margin: 0 0 0.85rem; color: #2a2420; }
     main.list { padding-bottom: 0; }
   </style>
