@@ -552,3 +552,22 @@ body.theme-cleaning { --badge: #2b4c6f; }
   font-size: 0.78rem;
   line-height: 1.35;
 }
+
+.shop-cart {
+  margin: 0.25rem auto 1.5rem;
+  text-align: center;
+}
+.shop-cart .btn {
+  width: 100%;
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+}
+.shop-cart .cart-note {
+  display: block;
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+#product-list { scroll-margin-top: 0.75rem; }
