@@ -186,16 +186,14 @@ a { color: inherit; }
   border-radius: 0.9rem;
   background: var(--tile, #efe4d8);
   overflow: hidden;
-  aspect-ratio: 3 / 4;
   align-self: start;
 }
 
 .visual img {
   display: block;
   width: 100%;
-  height: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   object-position: center;
 }
 
@@ -489,4 +487,59 @@ body.theme-cleaning { --badge: #2b4c6f; }
 .theme-bedroom .list { padding-bottom: 1.25rem; }
 @media (min-width: 640px) {
   .theme-bedroom .item { grid-template-columns: 8.5rem 1fr; }
+}
+
+.visual { aspect-ratio: auto; }
+.visual img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.photo-link { display: block; }
+.copy h2 a { color: inherit; text-decoration: none; }
+.copy h2 a:hover,
+.copy h2 a:focus-visible { text-decoration: underline; }
+.btn {
+  min-height: 3.15rem;
+  font-size: 1.02rem;
+  font-weight: 750;
+  color: #fff;
+}
+.shop-top { margin: 0 auto 0.85rem; text-align: center; }
+.shop-top .btn {
+  width: 100%;
+  min-height: 3.35rem;
+  font-size: 1.05rem;
+  background: #111;
+  color: #fff;
+}
+.theme-bedroom .visual { aspect-ratio: auto; }
+.theme-bedroom .visual img { aspect-ratio: auto; height: auto; object-fit: contain; }
+@media (max-width: 480px) {
+  body:not(.theme-index) .site-header { padding-top: 0.55rem; }
+  body:not(.theme-index) .disclosure { margin: 0.35rem auto 0.55rem; padding: 0.45rem 0.7rem; font-size: 0.74rem; }
+  body:not(.theme-index) .hero { padding: 0.1rem 0 0.45rem; }
+  body:not(.theme-index) .hero h1 { font-size: 1.45rem; }
+  body:not(.theme-index) .lede {
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  body:not(.theme-index) .item {
+    grid-template-columns: 5.4rem 1fr;
+    gap: 0.55rem;
+    padding: 0.55rem;
+  }
+  body:not(.theme-index) .why {
+    margin-bottom: 0.45rem;
+    font-size: 0.78rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
 }
